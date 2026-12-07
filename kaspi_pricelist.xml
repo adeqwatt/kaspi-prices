@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<kaspi_catalog xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd" date="2026-12-07 12:09">
+<kaspi_catalog xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd" date="2026-12-07 12:41">
   <company>PrimeComputers</company>
   <merchantid></merchantid>
   <offers>
@@ -7,7 +7,7 @@
       <model>Ноутбук Lenovo 83VD003HKJ Lenovo V15 G6 AMN 15.6&quot; FHD(1920x1080) TN/AMD Ryzen 3 30 up to 4.1GHz (4C)/8GB/256GB/AMD Radeon 610M /Wi-Fi 6/BT5.3/720P HD Camera/Windows 11 Home/1Y/Business Black</model>
       <brand>Lenovo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="18"/>
+        <availability available="yes" storeId="PP1" stockCount="17"/>
         <availability available="no" storeId="PP2" stockCount="0"/>
       </availabilities>
       <price>370290</price>
@@ -97,7 +97,7 @@
       <model>Ноутбук Lenovo 21UT00AFKJ ThinkBook 16 G9 AHP 16&quot; WUXGA (1920x1200) IPS/AMD Ryzen 5 220 up to 4.9GHz (6Cores)/16GB/512GB/AMD Radeon 740M /Wi-Fi 7/BT5.4/5MP Camera/BKLT/FPR/Windows 11 Home/1Y/Arctic Grey</model>
       <brand>Lenovo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="29"/>
+        <availability available="yes" storeId="PP1" stockCount="28"/>
         <availability available="no" storeId="PP2" stockCount="0"/>
       </availabilities>
       <price>662790</price>
@@ -160,7 +160,7 @@
       <model>Ноутбук Asus 90NX0881-M03PM0 ExpertBook P1503CVAY-S73165W 15.6&quot; FHD(1920x1080) IPS/Intel Core 5 210H up to 4.8GHz (8C)/8GB/256GB/Intel Graphics/Wi-Fi 6/BT5.4/1080P FHD Camera/FPR/Windows 11 Home/1Y/Misty Grey</model>
       <brand>Asus</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="134"/>
+        <availability available="yes" storeId="PP1" stockCount="135"/>
         <availability available="no" storeId="PP2" stockCount="0"/>
       </availabilities>
       <price>360990</price>
@@ -183,20 +183,11 @@
       </availabilities>
       <price>476990</price>
     </offer>
-    <offer sku="90NX0871-M02LC0">
-      <model>Ноутбук Asus 90NX0871-M02LC0 ExpertBook P1403CVAY-S62222W 14&quot; FHD(1920x1080) IPS/Intel Core 5 210H up to 4.8GHz (8C)/16GB/512GB/Intel Graphics/Wi-Fi 6/BT5.4/1080P FHD Camera/FPR/Windows 11 Home/1Y/Misty Grey</model>
-      <brand>Asus</brand>
-      <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="1"/>
-        <availability available="no" storeId="PP2" stockCount="0"/>
-      </availabilities>
-      <price>475590</price>
-    </offer>
     <offer sku="90NX0881-M03PR0">
       <model>Ноутбук ASUS 90NX0881-M03PR0 ExpertBook P1 P1503CVAY-S73166W 15.6&quot; FHD (19201080) IPS-level/Intel Core 5 210H up to 4,8GHz 8Core/16GB DDR4-2666/512GB SSD PCIe Gen4/Intel Graphics/Wi-Fi 6/BT5.4/1080p FHD/HDMI 1.4/USB-C/FP/Num-key/Windows 11 Home/1Y/Misty Grey</model>
       <brand>Asus</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="97"/>
+        <availability available="yes" storeId="PP1" stockCount="96"/>
         <availability available="no" storeId="PP2" stockCount="0"/>
       </availabilities>
       <price>485090</price>
@@ -224,7 +215,7 @@
       <brand>Asus</brand>
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="71"/>
-        <availability available="yes" storeId="PP2" stockCount="1"/>
+        <availability available="no" storeId="PP2" stockCount="0"/>
       </availabilities>
       <price>508990</price>
     </offer>
@@ -250,7 +241,7 @@
       <model>Ноутбук Asus 90NX0881-M03PS0 ExpertBook P1503CVAY-S73167W 15.6&quot; FHD(1920x1080) IPS/Intel Core 7 240H up to 5.2Ghz (10C)/16GB/512GB/Intel Graphics/Wi-Fi 6/BT5.4/1080P FHD Camera/FPR/Windows 11 Home/1Y/Misty Grey</model>
       <brand>Asus</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="52"/>
+        <availability available="yes" storeId="PP1" stockCount="51"/>
         <availability available="no" storeId="PP2" stockCount="0"/>
       </availabilities>
       <price>540990</price>
@@ -331,7 +322,7 @@
       <model>Ноутбук Asus 90NR0QS1-M00AT0 TUF Gaming 16 FX610JH-TU083W 16&quot; WUXGA(1920x1200) IPS 144Hz/Intel Core i7-14650HX 2,2Ghz (16Cores)/16GB/512GB/NVIDIA GeForce RTX5050 8GB/Wi-Fi 6/BT5.4/720P HD Camera/RGB Backlit/Windows 11 Home/1Y/Off Black</model>
       <brand>Asus</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="30"/>
+        <availability available="yes" storeId="PP1" stockCount="29"/>
         <availability available="no" storeId="PP2" stockCount="0"/>
       </availabilities>
       <price>856490</price>
@@ -340,7 +331,7 @@
       <model>Ноутбук Asus 90NR0NN1-M00FT0 TUF Gaming A18 FA808UM-S8267W 18&apos;&apos; WUXGA (1920 x 1200) IPS 144Hz/AMD Ryzen 7 253 up to 4.9GHz (8C)/16GB/512GB/NVIDIA GeForce RTX5060 8GB/Wi-Fi 6E/BT5.4/IR+1080P FHD Camera/RGB Backlit/Windows 11 Home/1Y/Jaeger Gray</model>
       <brand>Asus</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="10"/>
+        <availability available="yes" storeId="PP1" stockCount="2"/>
         <availability available="no" storeId="PP2" stockCount="0"/>
       </availabilities>
       <price>980390</price>
@@ -352,7 +343,7 @@
         <availability available="yes" storeId="PP1" stockCount="4"/>
         <availability available="no" storeId="PP2" stockCount="0"/>
       </availabilities>
-      <price>1122719</price>
+      <price>1122711</price>
     </offer>
     <offer sku="90NB1861-M004K0">
       <model>Ноутбук Asus 90NB1861-M004K0 ProArt PZ14 HT7407NA-SN096X 14&quot; 3K (2880 x 1800) Touch OLED 144Hz/Snapdragon X2 Elite up to 4.0GHz (18C)/16GB/512GB/Qualcomm Adreno GPU/Wi-Fi 7/BT6.0/Front 8.0M camera + IR, Rear 13.0M Ultra HD/BKLT/Windows 11 Pro/1Y/Nano Black</model>
@@ -379,7 +370,7 @@
         <availability available="yes" storeId="PP1" stockCount="8"/>
         <availability available="no" storeId="PP2" stockCount="0"/>
       </availabilities>
-      <price>1233486</price>
+      <price>1233483</price>
     </offer>
     <offer sku="90NB17W1-M007C0">
       <model>Ноутбук Asus 90NB17W1-M007C0 Zenbook A16 UX3607OA-SQ013W  16&quot; 3K (2880 x 1800) OLED 120Hz/Snapdragon X2 Elite Extreme up to 4.4GHz (18C)/48GB/1TB SSD/Qualcomm Adreno GPU/Wi-Fi 7/BT5.4/IR+FHD Camera/BKLT/Windows 11 Home/1Y/Zabriskie Beige</model>
@@ -545,19 +536,10 @@
     <offer sku="NKLPA15PROYF5516512">
       <model>Ноутбук Ninkear NKLPA15PROYF5516512 A15 Pro 15.6&quot; FHD(1920x1080) IPS/AMD Ryzen 5 5500U/16GB/512GB/Wi-Fi 6/BKLT/FPR/Windows 11 Home/1Y</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="116"/>
-        <availability available="yes" storeId="PP2" stockCount="6"/>
+        <availability available="yes" storeId="PP1" stockCount="119"/>
+        <availability available="yes" storeId="PP2" stockCount="3"/>
       </availabilities>
       <price>295990</price>
-    </offer>
-    <offer sku="82XB00LGRK">
-      <model>Ноутбук Lenovo 82XB00LGRK IdeaPad Slim 3 15IAN8 15.6&quot; FHD(1920x1080) IPS/Intel N100 up to 3.4GHz Quad/8GB/512GB/Integrated Intel UHD /Wi-Fi 6/BT5.2/720P HD Camera/Windows 11 Home/1Y/Arctic Grey</model>
-      <brand>Lenovo</brand>
-      <availabilities>
-        <availability available="no" storeId="PP1" stockCount="0"/>
-        <availability available="no" storeId="PP2" stockCount="0"/>
-      </availabilities>
-      <price>249850</price>
     </offer>
     <offer sku="83K4000GRK">
       <model>Ноутбук Lenovo 83K4000GRK IdeaPad Slim 3 15IRH10R 15.3&quot; WUXGA (1920x1200) IPS/Intel Core 7 240H up to 5.2GHz (P), 4.0GHz (E) (10Cores)/16GB/1TB SSD/Integrated/Wi-Fi 6/BT5.2/720P HD Camera/Windows 11 Home/1Y/Luna Grey</model>
@@ -566,7 +548,7 @@
         <availability available="no" storeId="PP1" stockCount="0"/>
         <availability available="yes" storeId="PP2" stockCount="1"/>
       </availabilities>
-      <price>448990</price>
+      <price>375990</price>
     </offer>
   </offers>
 </kaspi_catalog>
