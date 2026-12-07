@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<kaspi_catalog xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd" date="2026-12-04 16:17">
+<kaspi_catalog xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd" date="2026-12-07 10:09">
   <company>PrimeComputers</company>
   <merchantid></merchantid>
   <offers>
@@ -109,7 +109,7 @@
         <availability available="yes" storeId="PP1" stockCount="25"/>
         <availability available="no" storeId="PP2" stockCount="0"/>
       </availabilities>
-      <price>709990</price>
+      <price>699090</price>
     </offer>
     <offer sku="83QS004CRK">
       <model>Ноутбук Lenovo 83QS004CRK Yoga Slim 7 14AGP11 14&quot; WUXGA (1920x1200) Touch OLED/AMD Ryzen AI 7 445 up to 4.6GHz (6C)/Integrated AMD Ryzen AI/16GB/1TB SSD/AMD Radeon 840M /Wi-Fi 7/BT5.4/5MP+IR/BKLT/Windows 11 Home/1Y/Tidal Teal</model>
@@ -160,7 +160,7 @@
       <model>Ноутбук Asus 90NX0881-M03PM0 ExpertBook P1503CVAY-S73165W 15.6&quot; FHD(1920x1080) IPS/Intel Core 5 210H up to 4.8GHz (8C)/8GB/256GB/Intel Graphics/Wi-Fi 6/BT5.4/1080P FHD Camera/FPR/Windows 11 Home/1Y/Misty Grey</model>
       <brand>Asus</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="135"/>
+        <availability available="yes" storeId="PP1" stockCount="134"/>
         <availability available="no" storeId="PP2" stockCount="0"/>
       </availabilities>
       <price>360990</price>
@@ -217,7 +217,7 @@
         <availability available="yes" storeId="PP1" stockCount="140"/>
         <availability available="no" storeId="PP2" stockCount="0"/>
       </availabilities>
-      <price>504825</price>
+      <price>504770</price>
     </offer>
     <offer sku="90NB1AT1-M00980">
       <model>Ноутбук Asus 90NB1AT1-M00980 Vivobook 15 M1502UA-BQ162W 15.6&quot; FHD (1920x1080) IPS-level 60Hz/AMD Ryzen 5 125 up to 4.5GHz (4C/8T)/16GB DDR5/512GB SSD/AMD Radeon Graphics/Wi-Fi 6/BT5.4/720P HD Camera/BKLT/Windows 11 Home/Quiet Blue</model>
@@ -262,7 +262,7 @@
         <availability available="yes" storeId="PP1" stockCount="10"/>
         <availability available="no" storeId="PP2" stockCount="0"/>
       </availabilities>
-      <price>542990</price>
+      <price>542665</price>
     </offer>
     <offer sku="90NB1961-M00D80">
       <model>Ноутбук Asus 90NB1961-M00D80 Vivobook S16 S5652MA-TK179W 16&quot; WUXGA(1920x1200) IPS 144Hz/Intel Core 7 350 up to 4.8GHz (6C)/16GB/256GB/Intel Graphics/Wi-Fi 6/BT5.4/1080P FHD Camera/Windows 11 Home/1Y/Cool Silver</model>
@@ -280,7 +280,7 @@
         <availability available="yes" storeId="PP1" stockCount="20"/>
         <availability available="no" storeId="PP2" stockCount="0"/>
       </availabilities>
-      <price>602990</price>
+      <price>593690</price>
     </offer>
     <offer sku="90NR0JF7-M010K0">
       <model>Ноутбук Asus 90NR0JF7-M010K0 TUF Gaming A15 FA506NCG-HN469W 15.6&quot; FHD(1920x1080) IPS 144Hz/AMD Ryzen 7 155 up to 4.7GHz (6C)/16GB/512GB/NVIDIA GeForce RTX3050 4GB/Wi-Fi 6/BT5.3/720P HD Camera/RGB Backlit/Windows 11 Home/1Y/Graphite Black</model>
@@ -289,7 +289,7 @@
         <availability available="yes" storeId="PP1" stockCount="24"/>
         <availability available="no" storeId="PP2" stockCount="0"/>
       </availabilities>
-      <price>605990</price>
+      <price>596790</price>
     </offer>
     <offer sku="90NB1941-M00P90">
       <model>Ноутбук Asus 90NB1941-M00P90 Zenbook 14 UX3480AA-U1511W 14&quot; FHD(1920x1200) OLED/Intel Core Ultra 5 325 up to 4.5GHz (8C)/16GB/256GB/Intel Graphics/Wi-Fi 6E/BT5.4/IR+FHD Camera/RGB Backlit/Windows 11 Home/1Y/Arctic Blue</model>
@@ -298,7 +298,7 @@
         <availability available="yes" storeId="PP1" stockCount="27"/>
         <availability available="no" storeId="PP2" stockCount="0"/>
       </availabilities>
-      <price>631990</price>
+      <price>631715</price>
     </offer>
     <offer sku="90NB1945-M00PA0">
       <model>Ноутбук Asus 90NB1945-M00PA0 Zenbook 14 UX3480AA-U1512W 14&quot; FHD(1920x1200) OLED 60Hz/Intel Core Ultra 5 325 up to 4.5GHz (8C)/16GB/256GB SSD/Intel Graphics/Wi-Fi 6E/BT5.4/IR+FHD Camera/100% DCI-P3/BKLT/Windows 11 Home/Zabriskie Beige</model>
@@ -316,7 +316,7 @@
         <availability available="yes" storeId="PP1" stockCount="29"/>
         <availability available="no" storeId="PP2" stockCount="0"/>
       </availabilities>
-      <price>696990</price>
+      <price>685890</price>
     </offer>
     <offer sku="90NR0NM1-M005M0">
       <model>Ноутбук Asus 90NR0NM1-M005M0 TUF Gaming A18 FA808UH-S8058W 18&apos;&apos; WUXGA (1920 x 1200) IPS 144Hz/AMD Ryzen 7 260 3,8GHz (8C)/16GB/512GB/NVIDIA GeForce RTX5050 8GB/Wi-Fi 6E/BT5.4/IR+1080P FHD Camera/RGB Backlit/Windows 11 Home/1Y/Jaeger Gray</model>
@@ -334,7 +334,7 @@
         <availability available="yes" storeId="PP1" stockCount="30"/>
         <availability available="no" storeId="PP2" stockCount="0"/>
       </availabilities>
-      <price>869990</price>
+      <price>856490</price>
     </offer>
     <offer sku="90NR0NN1-M00FT0">
       <model>Ноутбук Asus 90NR0NN1-M00FT0 TUF Gaming A18 FA808UM-S8267W 18&apos;&apos; WUXGA (1920 x 1200) IPS 144Hz/AMD Ryzen 7 253 up to 4.9GHz (8C)/16GB/512GB/NVIDIA GeForce RTX5060 8GB/Wi-Fi 6E/BT5.4/IR+1080P FHD Camera/RGB Backlit/Windows 11 Home/1Y/Jaeger Gray</model>
@@ -343,7 +343,7 @@
         <availability available="yes" storeId="PP1" stockCount="10"/>
         <availability available="no" storeId="PP2" stockCount="0"/>
       </availabilities>
-      <price>995990</price>
+      <price>980390</price>
     </offer>
     <offer sku="90NR0KW8-M00DU0">
       <model>Ноутбук Asus 90NR0KW8-M00DU0 ROG Strix G16 G614PM-TS276W 16&quot; WQXGA(2560x1600) IPS 300Hz/AMD Ryzen 9 8940HX up to 5.3GHz (16C)/16GB/512GB/NVIDIA GeForce RTX5060 8GB/Wi-Fi 6E/BT5.3/1080P FHD Camera/RGB Backlit PerKey/Windows 11 Home/1Y/Volt Green</model>
@@ -352,7 +352,7 @@
         <availability available="yes" storeId="PP1" stockCount="4"/>
         <availability available="no" storeId="PP2" stockCount="0"/>
       </availabilities>
-      <price>1132990</price>
+      <price>1122826</price>
     </offer>
     <offer sku="90NB1861-M004K0">
       <model>Ноутбук Asus 90NB1861-M004K0 ProArt PZ14 HT7407NA-SN096X 14&quot; 3K (2880 x 1800) Touch OLED 144Hz/Snapdragon X2 Elite up to 4.0GHz (18C)/16GB/512GB/Qualcomm Adreno GPU/Wi-Fi 7/BT6.0/Front 8.0M camera + IR, Rear 13.0M Ultra HD/BKLT/Windows 11 Pro/1Y/Nano Black</model>
@@ -379,7 +379,7 @@
         <availability available="yes" storeId="PP1" stockCount="8"/>
         <availability available="no" storeId="PP2" stockCount="0"/>
       </availabilities>
-      <price>1233895</price>
+      <price>1233590</price>
     </offer>
     <offer sku="90NB17W1-M007C0">
       <model>Ноутбук Asus 90NB17W1-M007C0 Zenbook A16 UX3607OA-SQ013W  16&quot; 3K (2880 x 1800) OLED 120Hz/Snapdragon X2 Elite Extreme up to 4.4GHz (18C)/48GB/1TB SSD/Qualcomm Adreno GPU/Wi-Fi 7/BT5.4/IR+FHD Camera/BKLT/Windows 11 Home/1Y/Zabriskie Beige</model>
@@ -388,7 +388,7 @@
         <availability available="yes" storeId="PP1" stockCount="35"/>
         <availability available="no" storeId="PP2" stockCount="0"/>
       </availabilities>
-      <price>1267990</price>
+      <price>1263246</price>
     </offer>
     <offer sku="90NB16Q6-M00PK0">
       <model>Ноутбук Asus 90NB16Q6-M00PK0 Zenbook S 14 UX5406AA-SW046W 14&quot; 3К (2880 x 1800)  OLED 120Hz/Intel Core Ultra 9 386H up to 4.9GHz (16C)/32GB/1TB SSD/Intel Graphics/Wi-Fi 7/BT6.0/IR+FHD Camera/BKLT/Windows 11 Home/1Y/Antrim Gray</model>
@@ -433,7 +433,7 @@
         <availability available="yes" storeId="PP1" stockCount="8"/>
         <availability available="no" storeId="PP2" stockCount="0"/>
       </availabilities>
-      <price>3492990</price>
+      <price>3438390</price>
     </offer>
     <offer sku="D5FJ8EA">
       <model>Системный блок HP D5FJ8EA OmniDesk Desktop M02-0006ci PC Intel Core i3-14100 up to 4.7GHz (4C)/8GB/512GB/Integrated/USB mouse+keyboard/Wi-Fi 6/BT5.4/DOS/1Y/Meteor Silver</model>
@@ -469,7 +469,7 @@
         <availability available="yes" storeId="PP1" stockCount="16"/>
         <availability available="no" storeId="PP2" stockCount="0"/>
       </availabilities>
-      <price>611990</price>
+      <price>602690</price>
     </offer>
     <offer sku="E1SD2EA">
       <model>Ноутбук HP E1SD2EA OmniBook 7 AeroNGAI 13-bg1013ci 13,3&quot; WUXGA(1920x1200) IPS/AMD Ryzen AI 7 350 up to 5,0Ghz 8Core/16GB/512GB/AMD Radeon 860M/Wi-Fi 6Е/BT5.3/5MP+IR/BKLT/Windows 11 Home/1Y/Glacier silver</model>
@@ -478,7 +478,7 @@
         <availability available="yes" storeId="PP1" stockCount="15"/>
         <availability available="no" storeId="PP2" stockCount="0"/>
       </availabilities>
-      <price>628990</price>
+      <price>619290</price>
     </offer>
     <offer sku="E1SE8EA">
       <model>Ноутбук HP E1SE8EA OmniBook X Laptop Next Gen AI 14-ka0013ci 14&quot; 2K (1920x1200) OLED/Intel Core Ultra 7 355 up to 4.7Ghz (8С)/16GB/1TB SSD/Intel Graphics/Wi-Fi 7/BT6.0/5MP+IR/BKLT/Windows 11 Home/1Y/Glacier silver</model>
@@ -545,7 +545,7 @@
     <offer sku="NKLPA15PROYF5516512">
       <model>Ноутбук Ninkear NKLPA15PROYF5516512 A15 Pro 15.6&quot; FHD(1920x1080) IPS/AMD Ryzen 5 5500U/16GB/512GB/Wi-Fi 6/BKLT/FPR/Windows 11 Home/1Y</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="119"/>
+        <availability available="yes" storeId="PP1" stockCount="116"/>
         <availability available="yes" storeId="PP2" stockCount="6"/>
       </availabilities>
       <price>295990</price>
@@ -555,9 +555,9 @@
       <brand>Lenovo</brand>
       <availabilities>
         <availability available="no" storeId="PP1" stockCount="0"/>
-        <availability available="yes" storeId="PP2" stockCount="1"/>
+        <availability available="no" storeId="PP2" stockCount="0"/>
       </availabilities>
-      <price>267990</price>
+      <price>249850</price>
     </offer>
     <offer sku="83K4000GRK">
       <model>Ноутбук Lenovo 83K4000GRK IdeaPad Slim 3 15IRH10R 15.3&quot; WUXGA (1920x1200) IPS/Intel Core 7 240H up to 5.2GHz (P), 4.0GHz (E) (10Cores)/16GB/1TB SSD/Integrated/Wi-Fi 6/BT5.2/720P HD Camera/Windows 11 Home/1Y/Luna Grey</model>
