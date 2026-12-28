@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<kaspi_catalog xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd" date="2026-12-29 00:10">
+<kaspi_catalog xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd" date="2026-12-29 01:11">
   <company>PrimeComputers</company>
   <merchantid></merchantid>
   <offers>
@@ -262,7 +262,7 @@
         <availability available="yes" storeId="PP1" stockCount="120"/>
         <availability available="no" storeId="PP2" stockCount="0"/>
       </availabilities>
-      <price>503950</price>
+      <price>506990</price>
     </offer>
     <offer sku="90NB1992-M00PN0">
       <model>Ноутбук Asus 90NB1992-M00PN0 Vivobook S14 S5452MA-TM213W 14.0&quot; WUXGA (1920x1200) IPS-level 60Hz/Intel Core 5 320 up to 4.6GHz (6C/6T)/16GB LPDDR5X/256GB SSD/Intel Graphics/Wi-Fi 6/BT5.4/1080P FHD Camera/BKLT/Windows 11 Home/Cool Silver</model>
@@ -271,7 +271,7 @@
         <availability available="yes" storeId="PP1" stockCount="140"/>
         <availability available="no" storeId="PP2" stockCount="0"/>
       </availabilities>
-      <price>503455</price>
+      <price>506990</price>
     </offer>
     <offer sku="90NB1AT1-M00980">
       <model>Ноутбук Asus 90NB1AT1-M00980 Vivobook 15 M1502UA-BQ162W 15.6&quot; FHD (1920x1080) IPS-level 60Hz/AMD Ryzen 5 125 up to 4.5GHz (4C/8T)/16GB DDR5/512GB SSD/AMD Radeon Graphics/Wi-Fi 6/BT5.4/720P HD Camera/BKLT/Windows 11 Home/Quiet Blue</model>
@@ -325,7 +325,7 @@
         <availability available="yes" storeId="PP1" stockCount="19"/>
         <availability available="no" storeId="PP2" stockCount="0"/>
       </availabilities>
-      <price>604713</price>
+      <price>604662</price>
     </offer>
     <offer sku="90NR0MZ6-M00Z90">
       <model>Ноутбук Asus 90NR0MZ6-M00Z90 TUF Gaming F16 FX607VJG-TU510W 16&quot; FHD+ (1920 х 1200) IPS-level 144Hz/Intel Core 5 205H up to 4,8GHz (8C)/16GB DDR4-2666/512GB SSD PCIe Gen4/NVIDIA GeForce RTX 3050 6GB GDDR6/Wi-Fi 6/BT5.2/720p HD/RGB Backlit/Num-key/Windows 11 Home/Mecha Gray</model>
@@ -334,7 +334,7 @@
         <availability available="yes" storeId="PP1" stockCount="408"/>
         <availability available="no" storeId="PP2" stockCount="0"/>
       </availabilities>
-      <price>630405</price>
+      <price>630324</price>
     </offer>
     <offer sku="90NB1941-M00P90">
       <model>Ноутбук Asus 90NB1941-M00P90 Zenbook 14 UX3480AA-U1511W 14&quot; FHD(1920x1200) OLED/Intel Core Ultra 5 325 up to 4.5GHz (8C)/16GB/256GB/Intel Graphics/Wi-Fi 6E/BT5.4/IR+FHD Camera/RGB Backlit/Windows 11 Home/1Y/Arctic Blue</model>
@@ -415,7 +415,7 @@
         <availability available="yes" storeId="PP1" stockCount="8"/>
         <availability available="no" storeId="PP2" stockCount="0"/>
       </availabilities>
-      <price>1253991</price>
+      <price>1253963</price>
     </offer>
     <offer sku="90NB17H2-M00VJ0">
       <model>Ноутбук Asus 90NB17H2-M00VJ0 Zenbook S 16 UM5606GA-SS022W  16.0&apos;&apos; 3K (2880x1800) 120Hz OLED/AMD Ryzen AI 7 445/32GB RAM/1TB PCIe 4.0 SSD/AMD Radeon Graphics/Wi-Fi 7/FHD IR Camera/Win 11 Home/Color Scandinavian White</model>
@@ -478,7 +478,7 @@
         <availability available="yes" storeId="PP1" stockCount="7"/>
         <availability available="no" storeId="PP2" stockCount="0"/>
       </availabilities>
-      <price>3505682</price>
+      <price>3505702</price>
     </offer>
     <offer sku="D74BQEA">
       <model>Ноутбук HP D74BQEA OmniBook 3 Laptop 16-by0033ci 16&quot; WUXGA (1920x1200) IPS/AMD Ryzen 5 40 up to 4.3Ghz 4Cores/8GB/512GB/AMDRadeon 610M/Wi-Fi 6/BT5.4/1080p FHD/DOS/1Y/Mica silver</model>
@@ -637,7 +637,7 @@
       <model>Ноутбук HP E1SJ9EA OMEN MAX Gaming Laptop 16-ah0042ci 16&quot; WQXGA(2560x1600) IPS 60-240Hz/Intel Core Ultra 9 275HX up to 5,4GHz 24Core/32GB/1TB SSD/NVIDIA GeForce RTX5090 24GB/Wi-Fi 7/BT5.4/ 1080p + IR/RGB Backlit Per key/Windows 11 Home/1Y/White aluminum</model>
       <brand>HP</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="9"/>
+        <availability available="yes" storeId="PP1" stockCount="8"/>
         <availability available="no" storeId="PP2" stockCount="0"/>
       </availabilities>
       <price>2086990</price>
