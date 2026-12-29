@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<kaspi_catalog xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd" date="2026-12-29 12:10">
+<kaspi_catalog xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd" date="2026-12-29 12:25">
   <company>PrimeComputers</company>
   <merchantid></merchantid>
   <offers>
@@ -325,7 +325,7 @@
         <availability available="yes" storeId="PP1" stockCount="19"/>
         <availability available="no" storeId="PP2" stockCount="0"/>
       </availabilities>
-      <price>604356</price>
+      <price>604305</price>
     </offer>
     <offer sku="90NR0MZ6-M00Z90">
       <model>Ноутбук Asus 90NR0MZ6-M00Z90 TUF Gaming F16 FX607VJG-TU510W 16&quot; FHD+ (1920 х 1200) IPS-level 144Hz/Intel Core 5 205H up to 4,8GHz (8C)/16GB DDR4-2666/512GB SSD PCIe Gen4/NVIDIA GeForce RTX 3050 6GB GDDR6/Wi-Fi 6/BT5.2/720p HD/RGB Backlit/Num-key/Windows 11 Home/Mecha Gray</model>
